@@ -1,0 +1,21 @@
+node_modules/
+.next/
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+.DS_Store
+next-env.d.ts
+
+__pycache__/
+*.pyc
+
+# Local deployment and credentials
+.vercel/
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
