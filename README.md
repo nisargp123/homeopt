@@ -1,6 +1,24 @@
-# HomeOpt
+# HomeOpt — Mortgage Financing Optimizer
 
-HomeOpt is an open-source mortgage financing research dashboard developed by Neil Patel. Compare lender quotes and explore how available cash can be allocated across down payments, reserves and extra principal. All calculations run locally in the browser.
+[**Live demo**](https://homeopt.vercel.app/) · [Methodology](docs/financial-mathematics.md) · [Validation](docs/validation.md)
+
+HomeOpt is a browser-based financial modeling and constrained optimization project by Neil Patel, a Data Science student at UNC–Chapel Hill. It helps compare down payments, mortgage discount points, and lender quotes under a limited cash budget.
+
+## What it demonstrates
+
+- **Financial modeling:** Fixed-rate amortization, closing cash, PMI assumptions, and borrowing-cost calculations.
+- **Optimization:** Deterministic grid search over feasible down payment/discount point combinations; advanced trade-off and Pareto analysis.
+- **Data visualization:** Interactive allocation heatmaps, schedules, and comparison of feasible strategies.
+- **Validation:** Vitest unit tests, TypeScript checks, and independent Python Decimal reference calculations.
+
+Built with Next.js, React, TypeScript, Tailwind CSS, Recharts, Vitest, and Python. No accounts, databases, paid APIs, or environment variables are required.
+
+## Try it
+
+1. Enter a home price, available cash, rate, and loan term.
+2. Explore the heatmap of down payment versus points.
+3. Select a feasible allocation to compare estimated borrowing costs and payments.
+4. Use advanced settings for actual lender quotes and explicit assumptions.
 
 ## Run locally
 
@@ -50,4 +68,4 @@ Advanced analysis contains schedules, offer comparisons and methodology. The ori
 - `docs/` describes [financial mathematics](docs/financial-mathematics.md), [assumptions](docs/model-assumptions.md) and [validation](docs/validation.md).
 - [ROADMAP.md](ROADMAP.md) records scope and future work.
 
-HomeOpt provides educational estimates. Quotes, eligibility and costs must be verified with the lender. No accounts, databases or paid services are required. The application is designed for static hosting on Vercel Hobby, though no deployment is performed.
+HomeOpt provides educational estimates. Quotes, eligibility and costs must be verified with the lender. No accounts, databases or paid services are required. The live demo is hosted on Vercel.
